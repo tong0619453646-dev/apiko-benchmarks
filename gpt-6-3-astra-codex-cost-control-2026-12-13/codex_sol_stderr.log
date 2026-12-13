@@ -1,0 +1,18 @@
+OpenAI Codex v0.160.0
+--------
+workdir: /path/to/workspace
+model: gpt-6.2-sol
+provider: apiko
+approval: never
+sandbox: read-only
+reasoning effort: low
+reasoning summaries: none
+session id: 01a27002-3937-7fd3-b0ec-02a26ab17cf4
+--------
+user
+Reply with exactly: CODEX_SOL_OK
+warning: Model metadata for `gpt-6.2-sol` not found. Defaulting to fallback metadata; this can degrade performance and cause issues.
+codex
+CODEX_SOL_OK
+tokens used
+16,476

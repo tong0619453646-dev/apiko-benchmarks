@@ -1,0 +1,18 @@
+OpenAI Codex v0.160.0
+--------
+workdir: /path/to/workspace
+model: gpt-6.3-astra
+provider: apiko
+approval: never
+sandbox: read-only
+reasoning effort: low
+reasoning summaries: none
+session id: 01a27002-145c-7153-a20a-aba5d293db9c
+--------
+user
+Reply with exactly: CODEX_ASTRA_OK
+warning: Model metadata for `gpt-6.3-astra` not found. Defaulting to fallback metadata; this can degrade performance and cause issues.
+codex
+CODEX_ASTRA_OK
+tokens used
+16,222
