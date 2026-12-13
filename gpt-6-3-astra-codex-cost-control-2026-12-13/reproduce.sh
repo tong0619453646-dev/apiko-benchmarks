@@ -16,7 +16,7 @@ model_auto_compact_token_limit = 220000
 
 [model_providers.apiko]
 name = "APIKO"
-base_url = "https://apiko.app/v1"
+base_url = "https://api.apiko.app/v1"
 env_key = "APIKO_API_KEY"
 wire_api = "responses"
 
