@@ -1,0 +1,10 @@
+Write a self-contained Python 3 module implementing a sliding-window rate limiter class `RateLimiter(max_requests: int, window_seconds: float)`.
+
+Requirements:
+1. Method `allow(key: str, now: float) -> bool`: returns True if the request at timestamp `now` is allowed and records it; returns False otherwise without recording it.
+2. A request recorded at timestamp `t` expires when `now - t >= window_seconds` (strictly sliding window, boundary inclusive for expiry).
+3. Method `retry_after(key: str, now: float) -> float`: returns `0.0` if a request at `now` would be allowed right now; otherwise returns the exact positive float seconds until the next request would be allowed (without mutating state).
+4. Raise `ValueError` in `__init__` if `max_requests <= 0` or `window_seconds <= 0`.
+5. Include 5 `assert` tests under `if __name__ == "__main__":`.
+
+Output ONLY a single ```python code block with no extra prose.
