@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-18",
+  "total_runs": 36,
+  "total_apiko_spend_usd": 0.46591,
+  "models": {
+    "claude-fable-5-2": {
+      "runs": 18,
+      "passed": 18,
+      "pass_rate_pct": 100.0,
+      "total_prompt_tokens": 15003,
+      "total_completion_tokens": 24154,
+      "total_apiko_usd": 0.43447,
+      "total_official_usd": 1.08618,
+      "apiko_cost_per_accepted_usd": 0.02414,
+      "official_cost_per_accepted_usd": 0.06034,
+      "median_total_s": 10.25,
+      "min_total_s": 4.5,
+      "max_total_s": 62.19,
+      "median_ttft_s": 10.13
+    },
+    "gpt-6.3-astra": {
+      "runs": 18,
+      "passed": 18,
+      "pass_rate_pct": 100.0,
+      "total_prompt_tokens": 10128,
+      "total_completion_tokens": 5835,
+      "total_apiko_usd": 0.03144,
+      "total_official_usd": 0.31442,
+      "apiko_cost_per_accepted_usd": 0.00175,
+      "official_cost_per_accepted_usd": 0.01747,
+      "median_total_s": 17.23,
+      "min_total_s": 6.34,
+      "max_total_s": 38.23,
+      "median_ttft_s": 6.35
+    }
+  },
+  "per_task": {
+    "t1_async_limiter": {
+      "claude-fable-5-2": {
+        "passed": "3/3",
+        "median_s": 31.6,
+        "range_s": "19.5-33.7",
+        "avg_in": 222,
+        "avg_out": 2394,
+        "apiko_per_accepted": 0.03901,
+        "official_per_accepted": 0.09752
+      },
+      "gpt-6.3-astra": {
+        "passed": "3/3",
+        "median_s": 14.7,
+        "range_s": "14.6-38.2",
+        "avg_in": 153,
+        "avg_out": 519,
+        "apiko_per_accepted": 0.0022,
+        "official_per_accepted": 0.02197
+      }
+    },
+    "t2_sql_ledger": {
+      "claude-fable-5-2": {
+        "passed": "3/3",
+        "median_s": 16.6,
+        "range_s": "11.2-21.8",
+        "avg_in": 307,
+        "avg_out": 1142,
+        "apiko_per_accepted": 0.01925,
+        "official_per_accepted": 0.04814
+      },
+      "gpt-6.3-astra": {
+        "passed": "3/3",
+        "median_s": 16.8,
+        "range_s": "9.7-19.2",
+        "avg_in": 185,
+        "avg_out": 264,
+        "apiko_per_accepted": 0.00121,
+        "official_per_accepted": 0.01205
+      }
+    },
+    "t3_272k_math": {
+      "claude-fable-5-2": {
+        "passed": "3/3",
+        "median_s": 7.6,
+        "range_s": "7.6-8.3",
+        "avg_in": 305,
+        "avg_out": 442,
+        "apiko_per_accepted": 0.00804,
+        "official_per_accepted": 0.02011
+      },
+      "gpt-6.3-astra": {
+        "passed": "3/3",
+        "median_s": 17.7,
+        "range_s": "6.3-28.9",
+        "avg_in": 238,
+        "avg_out": 137,
+        "apiko_per_accepted": 0.00074,
+        "official_per_accepted": 0.00738
+      }
+    },
+    "t4_log_json": {
+      "claude-fable-5-2": {
+        "passed": "3/3",
+        "median_s": 6.5,
+        "range_s": "4.5-9.3",
+        "avg_in": 3698,
+        "avg_out": 147,
+        "apiko_per_accepted": 0.01419,
+        "official_per_accepted": 0.03546
+      },
+      "gpt-6.3-astra": {
+        "passed": "3/3",
+        "median_s": 13.4,
+        "range_s": "7.5-22.4",
+        "avg_in": 2497,
+        "avg_out": 74,
+        "apiko_per_accepted": 0.00229,
+        "official_per_accepted": 0.02294
+      }
+    },
+    "t5_sql_migration": {
+      "claude-fable-5-2": {
+        "passed": "3/3",
+        "median_s": 5.6,
+        "range_s": "4.7-5.9",
+        "avg_in": 243,
+        "avg_out": 285,
+        "apiko_per_accepted": 0.00534,
+        "official_per_accepted": 0.01334
+      },
+      "gpt-6.3-astra": {
+        "passed": "3/3",
+        "median_s": 12.7,
+        "range_s": "6.9-25.7",
+        "avg_in": 143,
+        "avg_out": 73,
+        "apiko_per_accepted": 0.0004,
+        "official_per_accepted": 0.00405
+      }
+    },
+    "t6_arch_rfc": {
+      "claude-fable-5-2": {
+        "passed": "3/3",
+        "median_s": 50.2,
+        "range_s": "20.9-62.2",
+        "avg_in": 226,
+        "avg_out": 3642,
+        "apiko_per_accepted": 0.05899,
+        "official_per_accepted": 0.14749
+      },
+      "gpt-6.3-astra": {
+        "passed": "3/3",
+        "median_s": 27.3,
+        "range_s": "26.3-29.3",
+        "avg_in": 160,
+        "avg_out": 878,
+        "apiko_per_accepted": 0.00364,
+        "official_per_accepted": 0.03641
+      }
+    }
+  }
+}
