@@ -1,0 +1,26 @@
+{
+  "verified_at": "2026-12-19",
+  "currency": "USD",
+  "unit": "per_1M_tokens",
+  "openai_standard": {
+    "gpt-6.2-sol": {
+      "short_le_272k": { "input": 2.0, "cached_input": 0.1, "output": 10.0 },
+      "long_gt_272k": { "input": 4.0, "cached_input": 0.2, "output": 15.0 }
+    },
+    "gpt-6.3-astra": {
+      "short_le_272k": { "input": 8.0, "cached_input": 0.4, "output": 40.0 },
+      "long_gt_272k": { "input": 16.0, "cached_input": 0.8, "output": 60.0 }
+    }
+  },
+  "apiko_live": {
+    "source": "https://apiko.app/api/public/models?billing=all",
+    "gpt-6.2-sol": {
+      "short_le_272k": { "input": 0.1125, "cached_input": 0.005625, "output": 0.5625 },
+      "long_gt_272k": { "input": 0.198, "cached_input": 0.0099, "output": 0.7425 }
+    },
+    "gpt-6.3-astra": {
+      "short_le_272k": { "input": 0.8, "cached_input": 0.04, "output": 4.0 },
+      "long_gt_272k": { "input": 1.6, "cached_input": 0.08, "output": 6.0 }
+    }
+  }
+}
